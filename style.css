@@ -1,30 +1,77 @@
 body {
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    height: 100vh;
     margin: 0;
-    padding: 0;
+    overflow-x: hidden;
 }
-#profile-img {
-    width: 320px;
+
+.hero {
+    position: relative;
+    min-height: clamp(500px, 78vh, 760px);
+    overflow: hidden;
+    background: #fff;
+}
+
+.hero-title {
+    position: absolute;
+    z-index: 0;
+    top: 2%;
+    left: 50%;
+    width: 100%;
+    margin: 0;
+    color: #252122;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(4.5rem, 14vw, 100rem);
+    font-weight: 800;
+    letter-spacing: -0.075em;
+    line-height: 1;
+    text-align: center;
+    white-space: nowrap;
+    transform: translateX(-50%);
+}
+
+.hero-photo {
+    position: absolute;
+    z-index: 1;
+    bottom: -60px;
+    left: 50%;
+    width: min(52vw, 325px);
     height: auto;
+    transform: translateX(-50%);
 }
 
-#profile-svg {
-    width: 210px;
-    height: 210px;
+.hero-intro {
+    position: absolute;
+    z-index: 2;
+    bottom: 28px;
+    left: clamp(24px, 5vw, 64px);
+    width: min(360px, calc(100% - 48px));
+    color: #252122;
 }
 
-#image-container {
-    justify-content: center; /* Default centered */
+.hero-intro h2 {
+    margin: 0 0 4px;
+    font-size: 1.75rem;
+    font-weight: 700;
 }
 
-/* Media query for PC mode (screen width >= 1024px) */
-@media (min-width: 1024px) {
-    #image-container {
-        justify-content: flex-end; /* Align to the right in PC mode */
-    }
+.hero-intro p {
+    margin: 0 0 12px;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.hero-cv {
+    display: inline-block;
+    padding: 7px 18px;
+    border: 1px solid #510660;
+    border-radius: 24px;
+    color: #510660;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.hero-cv:hover {
+    background: #510660;
+    color: #fff;
 }
 
 .carousel img {
@@ -126,7 +173,38 @@ body {
     opacity: 0.9;
 }
 
-body {
-    overflow-x: hidden;
+@media (max-width: 600px) {
+    .hero {
+        min-height: 640px;
+    }
+
+    .hero-title {
+        top: 6%;
+        font-size: clamp(3rem, 14.5vw, 5.25rem);
+    }
+
+    .hero-photo {
+        bottom: 0;
+        width: min(88vw, 400px);
+    }
+
+    .hero-intro {
+        bottom: 20px;
+        left: 20px;
+        width: calc(100% - 40px);
+        box-sizing: border-box;
+        padding: 10px 12px;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.94);
+    }
+
+    .hero-intro h2 {
+        font-size: 1.5rem;
+    }
+
+    .hero-intro p {
+        max-width: 280px;
+        font-size: 0.9rem;
+    }
 }
 
