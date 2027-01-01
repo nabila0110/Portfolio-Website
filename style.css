@@ -1,13 +1,72 @@
 body {
     margin: 0;
     overflow-x: hidden;
+    background: #100b16;
+    color: #f5effa;
+}
+
+.navbar.bg-light {
+    background-color: #100b16 !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.55) !important;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .dropdown-item {
+    color: #f5effa !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .dropdown-item:hover {
+    color: #d8b4fe !important;
+}
+
+.navbar .dropdown-menu {
+    border-color: #392747;
+    background-color: #1b1422 !important;
+}
+
+.navbar .navbar-toggler {
+    border-color: #75439a;
+}
+
+.navbar .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.card {
+    border-color: #392747;
+    background-color: #1b1422;
+    color: #f5effa;
+}
+
+.btn-outline-secondary {
+    border-color: #a855f7;
+    color: #d8b4fe;
+}
+
+.btn-outline-secondary:hover {
+    border-color: #a855f7;
+    background-color: #7e22ce;
+    color: #fff;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1);
+}
+
+.btn-floating {
+    background-color: #7e22ce !important;
+    border-color: #7e22ce !important;
 }
 
 .hero {
     position: relative;
-    min-height: clamp(500px, 78vh, 760px);
+    min-height: calc(100vh - 64px);
+    min-height: calc(100svh - 64px);
     overflow: hidden;
-    background: #fff;
+    background: #100b16;
 }
 
 .hero-title {
@@ -17,7 +76,7 @@ body {
     left: 50%;
     width: 100%;
     margin: 0;
-    color: #252122;
+    color: #c084fc;
     font-family: Arial, Helvetica, sans-serif;
     font-size: clamp(4.5rem, 14vw, 100rem);
     font-weight: 800;
@@ -31,7 +90,7 @@ body {
 .hero-photo {
     position: absolute;
     z-index: 1;
-    bottom: -60px;
+    bottom: 0;
     left: 50%;
     width: min(52vw, 325px);
     height: auto;
@@ -44,7 +103,7 @@ body {
     bottom: 28px;
     left: clamp(24px, 5vw, 64px);
     width: min(360px, calc(100% - 48px));
-    color: #252122;
+    color: #f5effa;
 }
 
 .hero-intro h2 {
@@ -62,15 +121,16 @@ body {
 .hero-cv {
     display: inline-block;
     padding: 7px 18px;
-    border: 1px solid #510660;
+    border: 1px solid #a855f7;
     border-radius: 24px;
-    color: #510660;
+    background: #7e22ce;
+    color: #fff;
     font-weight: 600;
     text-decoration: none;
 }
 
 .hero-cv:hover {
-    background: #510660;
+    background: #a855f7;
     color: #fff;
 }
 
@@ -81,7 +141,7 @@ body {
     margin-bottom: 30px; 
     border-radius: 8px; 
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
-    background-color: #f9f9f9; 
+    background-color: #1b1422;
     transition: all 0.3s ease; 
   }
   .carousel-inner img {
@@ -113,7 +173,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1rem;
+    padding: 0.5rem 1rem;
 }
 
 .navbar-right {
@@ -175,7 +235,7 @@ body {
 
 @media (max-width: 600px) {
     .hero {
-        min-height: 640px;
+        min-height: max(520px, calc(100svh - 64px));
     }
 
     .hero-title {
@@ -194,8 +254,9 @@ body {
         width: calc(100% - 40px);
         box-sizing: border-box;
         padding: 10px 12px;
+        border: 1px solid rgba(192, 132, 252, 0.28);
         border-radius: 8px;
-        background: rgba(255, 255, 255, 0.94);
+        background: rgba(16, 11, 22, 0.94);
     }
 
     .hero-intro h2 {
